@@ -1,0 +1,79 @@
+{
+  "name": "Preços públicos de serviços de seguidores para Instagram em 2026",
+  "description": "Comparação de ofertas públicas de cinco fornecedores revisadas manualmente em 22 de julho de 2026.",
+  "version": "2026-07-22",
+  "publisher": {
+    "name": "Subio",
+    "url": "https://usesubio.com/"
+  },
+  "landingPage": "https://usesubio.com/dados/precos-seguidores-instagram-2026",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "methodology": "Revisão manual das páginas públicas de venda, perguntas frequentes e políticas dos fornecedores. Não foram feitos pedidos de teste.",
+  "caveats": [
+    "Os pacotes não são equivalentes: origem anunciada, quantidade, cobrança e garantia variam.",
+    "As informações são declarações públicas dos próprios fornecedores e não comprovam qualidade, retenção, segurança ou origem dos perfis.",
+    "Preços e condições podem mudar após a data da revisão."
+  ],
+  "records": [
+    {
+      "vendor": "Subio",
+      "offer": "1.000 seguidores",
+      "quantity": 1000,
+      "price": 9.9,
+      "currency": "BRL",
+      "billingModel": "one_time",
+      "passwordRequired": false,
+      "refillDays": 30,
+      "notes": "Perfil público; Pix ou cartão; entrega após confirmação do pagamento.",
+      "sourceUrl": "https://usesubio.com/#precos"
+    },
+    {
+      "vendor": "ENJAI",
+      "offer": "1.000 seguidores mundiais sem reposição",
+      "quantity": 1000,
+      "price": 8,
+      "currency": "BRL",
+      "billingModel": "one_time",
+      "passwordRequired": false,
+      "refillDays": 0,
+      "notes": "O fornecedor também publicava opções brasileiras com preços e garantias diferentes.",
+      "sourceUrl": "https://enjai.com.br/blog/como-comprar-seguidores-no-instagram"
+    },
+    {
+      "vendor": "Popularos",
+      "offer": "1.000 seguidores mundiais",
+      "quantity": 1000,
+      "price": 27.45,
+      "currency": "BRL",
+      "billingModel": "one_time",
+      "passwordRequired": false,
+      "refillDays": 180,
+      "notes": "A página anunciava reposição por seis meses e também oferecia um pacote brasileiro.",
+      "sourceUrl": "https://www.popularos.com/comprar-seguidores-instagram"
+    },
+    {
+      "vendor": "Turbinei",
+      "offer": "Plano Starter, 12 a 17 seguidores por dia",
+      "quantity": null,
+      "price": 47,
+      "currency": "BRL",
+      "billingModel": "monthly_subscription",
+      "passwordRequired": false,
+      "refillDays": null,
+      "notes": "Uma área da página destacava sete dias de garantia e outra mencionava 30 dias; a condição deve ser confirmada antes da compra.",
+      "sourceUrl": "https://turbinei.com/comprar-seguidores/"
+    },
+    {
+      "vendor": "Media Mister",
+      "offer": "500 seguidores",
+      "quantity": 500,
+      "price": 12,
+      "currency": "USD",
+      "billingModel": "one_time",
+      "passwordRequired": false,
+      "refillDays": 60,
+      "notes": "Compra internacional em dólar; câmbio e meio de pagamento podem alterar o custo final em reais.",
+      "sourceUrl": "https://www.mediamister.com/pt-br/blog/melhores-sites-para-comprar-seguidores-no-instagram/"
+    }
+  ]
+}

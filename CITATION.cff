@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "Preços públicos de serviços de seguidores para Instagram em 2026"
+type: dataset
+authors:
+  - family-names: "Felizola"
+    given-names: "Thiago"
+publisher: "Subio"
+version: "2026-07-22"
+date-released: 2026-07-22
+license: CC-BY-4.0
+url: "https://usesubio.com/dados/precos-seguidores-instagram-2026"
+repository-code: "https://github.com/tff2011/instagram-followers-prices-2026"
+keywords:
+  - Instagram
+  - seguidores
+  - preços
+  - social media
+  - Brasil
