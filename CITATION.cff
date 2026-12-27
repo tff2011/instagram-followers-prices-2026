@@ -6,8 +6,8 @@ authors:
   - family-names: "Felizola"
     given-names: "Thiago"
 publisher: "Subio"
-version: "2026-07-22"
-date-released: 2026-07-22
+version: "2026-12-26"
+date-released: 2026-12-26
 license: CC-BY-4.0
 url: "https://usesubio.com/dados/precos-seguidores-instagram-2026"
 repository-code: "https://github.com/tff2011/instagram-followers-prices-2026"
@@ -15,5 +15,7 @@ keywords:
   - Instagram
   - seguidores
   - preços
+  - Pix
   - social media
   - Brasil
+  - benchmark

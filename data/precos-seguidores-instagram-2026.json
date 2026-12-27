@@ -1,79 +1,97 @@
 {
   "name": "Preços públicos de serviços de seguidores para Instagram em 2026",
-  "description": "Comparação de ofertas públicas de cinco fornecedores revisadas manualmente em 22 de julho de 2026.",
-  "version": "2026-07-22",
+  "description": "Comparação de ofertas públicas de cinco fornecedores revisadas manualmente em 16 de novembro de 2026; em dois deles não havia oferta de seguidores para Instagram disponível para consulta nessa data.",
+  "version": "2026-11-16",
+  "datePublished": "2026-07-22",
+  "dateModified": "2026-11-16",
+  "temporalCoverage": "2026-07-22/2026-11-16",
   "publisher": {
     "name": "Subio",
     "url": "https://usesubio.com/"
   },
   "landingPage": "https://usesubio.com/dados/precos-seguidores-instagram-2026",
+  "repository": "https://github.com/tff2011/instagram-followers-prices-2026",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "methodology": "Revisão manual das páginas públicas de venda, perguntas frequentes e políticas dos fornecedores. Não foram feitos pedidos de teste.",
+  "variables": [
+    { "propertyID": "vendor", "name": "Fornecedor" },
+    { "propertyID": "reviewed_at", "name": "Data da revisão" },
+    { "propertyID": "offer", "name": "Oferta pública" },
+    { "propertyID": "quantity", "name": "Quantidade" },
+    { "propertyID": "price", "name": "Preço" },
+    { "propertyID": "currency", "name": "Moeda" },
+    { "propertyID": "billing_model", "name": "Modelo de cobrança" },
+    { "propertyID": "password_required", "name": "Exigência de senha" },
+    { "propertyID": "refill_days", "name": "Período anunciado de reposição" },
+    { "propertyID": "notes", "name": "Observações" },
+    { "propertyID": "source_url", "name": "URL da fonte" }
+  ],
   "caveats": [
     "Os pacotes não são equivalentes: origem anunciada, quantidade, cobrança e garantia variam.",
     "As informações são declarações públicas dos próprios fornecedores e não comprovam qualidade, retenção, segurança ou origem dos perfis.",
-    "Preços e condições podem mudar após a data da revisão."
+    "Preços e condições podem mudar após a data da revisão.",
+    "Campos sem valor indicam informação não publicada ou página indisponível na data da revisão: em 16 de novembro de 2026, a página da ENJAI não abriu e a Media Mister não exibia oferta de seguidores para Instagram."
   ],
   "records": [
     {
       "vendor": "Subio",
       "offer": "1.000 seguidores",
       "quantity": 1000,
-      "price": 9.9,
+      "price": 17.9,
       "currency": "BRL",
       "billingModel": "one_time",
       "passwordRequired": false,
-      "refillDays": 30,
-      "notes": "Perfil público; Pix ou cartão; entrega após confirmação do pagamento.",
+      "refillDays": 14,
+      "notes": "Perfil público; pagamento via Pix; entrega após confirmação do pagamento; nacionalidade não garantida.",
       "sourceUrl": "https://usesubio.com/#precos"
     },
     {
       "vendor": "ENJAI",
-      "offer": "1.000 seguidores mundiais sem reposição",
-      "quantity": 1000,
-      "price": 8,
-      "currency": "BRL",
-      "billingModel": "one_time",
-      "passwordRequired": false,
-      "refillDays": 0,
-      "notes": "O fornecedor também publicava opções brasileiras com preços e garantias diferentes.",
+      "offer": "Não informado: a página pública não abriu na data da revisão",
+      "quantity": null,
+      "price": null,
+      "currency": null,
+      "billingModel": null,
+      "passwordRequired": null,
+      "refillDays": null,
+      "notes": "O domínio enjai.com.br não respondia em 16 de novembro de 2026 e nenhuma oferta pôde ser consultada. O registro anterior, de 22 de julho de 2026, era de 1.000 seguidores mundiais sem reposição por R$ 8,00.",
       "sourceUrl": "https://enjai.com.br/blog/como-comprar-seguidores-no-instagram"
     },
     {
       "vendor": "Popularos",
       "offer": "1.000 seguidores mundiais",
       "quantity": 1000,
-      "price": 27.45,
+      "price": 34.9,
       "currency": "BRL",
       "billingModel": "one_time",
       "passwordRequired": false,
       "refillDays": 180,
-      "notes": "A página anunciava reposição por seis meses e também oferecia um pacote brasileiro.",
+      "notes": "A página anunciava reposição por seis meses a partir do pedido e também oferecia 1.000 seguidores brasileiros por R$ 69,90. O preço registrado é o exibido com desconto sobre R$ 65,00, sem cupom; em 22 de julho de 2026 era R$ 27,45.",
       "sourceUrl": "https://www.popularos.com/comprar-seguidores-instagram"
     },
     {
       "vendor": "Turbinei",
-      "offer": "Plano Starter, 12 a 17 seguidores por dia",
+      "offer": "Plano Iniciante, 12 a 17 seguidores por dia",
       "quantity": null,
       "price": 47,
       "currency": "BRL",
       "billingModel": "monthly_subscription",
       "passwordRequired": false,
       "refillDays": null,
-      "notes": "Uma área da página destacava sete dias de garantia e outra mencionava 30 dias; a condição deve ser confirmada antes da compra.",
+      "notes": "A página destacava garantia de sete dias e, em outro trecho, citava reposição automática nos primeiros 30 dias; a condição deve ser confirmada antes da compra. O mesmo plano também aparecia a R$ 126,90 por trimestre.",
       "sourceUrl": "https://turbinei.com/comprar-seguidores/"
     },
     {
       "vendor": "Media Mister",
-      "offer": "500 seguidores",
-      "quantity": 500,
-      "price": 12,
-      "currency": "USD",
-      "billingModel": "one_time",
+      "offer": "Não informado: serviço de seguidores para Instagram indisponível na data da revisão",
+      "quantity": null,
+      "price": null,
+      "currency": null,
+      "billingModel": null,
       "passwordRequired": false,
       "refillDays": 60,
-      "notes": "Compra internacional em dólar; câmbio e meio de pagamento podem alterar o custo final em reais.",
-      "sourceUrl": "https://www.mediamister.com/pt-br/blog/melhores-sites-para-comprar-seguidores-no-instagram/"
+      "notes": "A página do serviço exibia apenas o aviso de que ele voltaria em breve, sem pacote nem preço. Pedido sem senha e garantia de retenção de 60 dias constavam do FAQ geral, válido para todos os serviços. O registro anterior, de 22 de julho de 2026, era de 500 seguidores por US$ 12,00.",
+      "sourceUrl": "https://www.mediamister.com/pt-br/comprar-seguidores-no-instagram"
     }
   ]
 }
